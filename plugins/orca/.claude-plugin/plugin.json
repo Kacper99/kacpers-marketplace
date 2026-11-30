@@ -1,0 +1,8 @@
+{
+  "name": "orca",
+  "description": "Orchestrate Claude workers in Orca worktrees, on this host or paired Orca hosts",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kacper Martela"
+  }
+}
